@@ -1,0 +1,138 @@
+{
+  "id": "haus-official-fees-kr-2026",
+  "title": "Korean IP official fees (KRW), structured data",
+  "attribution": "HAUS Patent Law Office, https://hauspatent.com/fees/",
+  "license": "CC-BY-4.0",
+  "fee_authority": "Ministry of Intellectual Property (MOIP), Republic of Korea (formerly the Korean Intellectual Property Office, KIPO)",
+  "currency": "KRW",
+  "checked": "2026-12-28",
+  "legal_basis": "특허료 등의 징수규칙 (총리령). Decree No. 2182 (2026-12-22), in force 2027-01-01: base fee amounts unchanged; for applications filed on or after 2027-01-01 the individual reduction for filing and examination request fees is limited to 10 applications per right type per year; recovery fee provisions apply from 2027-03-16.",
+  "model_conditions": {
+    "filing_channel": "electronic",
+    "claims": 10,
+    "reductions_applied": false,
+    "vat_included": false
+  },
+  "notes": [
+    "Official fees are set by the Korean government in KRW and billed at cost by the office. They are separate from professional fees.",
+    "Amounts assume electronic filing and no reduction. Reductions for individuals, small and medium enterprises, universities and other eligible applicants are not included.",
+    "Example amounts with 10 claims are computed from the base amount plus the per-claim amount.",
+    "Official fees may be revised. The invoice and the authority's current schedule control."
+  ],
+  "sources": [
+    "https://hauspatent.com/fees/",
+    "https://hauspatent.com/en/fees/",
+    "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do"
+  ],
+  "patent": {
+    "application_fee": {
+      "korean_electronic": 46000,
+      "english_electronic": 73000,
+      "unit": "per application"
+    },
+    "examination_request_fee": {
+      "base": 166000,
+      "per_claim": 51000,
+      "example_10_claims": 676000
+    },
+    "reconsideration_request_fee": {
+      "base": 100000,
+      "per_claim": 10000,
+      "example_10_claims": 200000
+    },
+    "prioritized_examination_request_fee": 200000,
+    "paris_priority_claim_fee": 18000,
+    "pct_national_phase_translation_deadline_extension_1_month": 20000,
+    "amendment_fee_electronic": 4000,
+    "deadline_extension_fee_by_round": {
+      "1st": 20000,
+      "2nd": 30000,
+      "3rd": 60000,
+      "4th": 120000,
+      "5th_and_later": 240000
+    },
+    "registration_fee_years_1_to_3": {
+      "per_year_base": 13000,
+      "per_claim_per_year": 12000,
+      "example_10_claims_per_year": 133000,
+      "example_10_claims_3_years": 399000,
+      "due": "within 3 months of the date of service of the decision to register"
+    },
+    "annual_fee_years_4_to_25": [
+      {
+        "years": "4-6",
+        "per_year_base": 36000,
+        "per_claim_per_year": 20000,
+        "example_10_claims_per_year": 236000
+      },
+      {
+        "years": "7-9",
+        "per_year_base": 90000,
+        "per_claim_per_year": 34000,
+        "example_10_claims_per_year": 430000
+      },
+      {
+        "years": "10-12",
+        "per_year_base": 216000,
+        "per_claim_per_year": 49000,
+        "example_10_claims_per_year": 706000
+      },
+      {
+        "years": "13-25",
+        "per_year_base": 324000,
+        "per_claim_per_year": 49000,
+        "example_10_claims_per_year": 814000
+      }
+    ],
+    "trial_fees_electronic": {
+      "appeal_against_final_refusal_or_correction_trial": {
+        "base": 150000,
+        "per_claim": 15000,
+        "example_10_claims": 300000
+      },
+      "invalidation_or_scope_confirmation_trial": {
+        "base": 150000,
+        "per_claim": 15000,
+        "note": "Computed on the claims directly at issue, using the same formula as an appeal against a final refusal."
+      },
+      "patent_cancellation_application": {
+        "base": 50000,
+        "per_claim": 5000
+      }
+    }
+  },
+  "design": {
+    "application_fee_electronic": {
+      "full_examination": 94000,
+      "partial_examination": 45000,
+      "unit": "per design"
+    },
+    "prioritized_examination_request_fee": 70000
+  },
+  "trademark": {
+    "application_fee_per_class": 46000,
+    "application_fee_condition": "up to 10 designated goods per class under the Korean designated goods list",
+    "registration_fee_10_years_per_class": 201000,
+    "local_tax_per_registration": 9120,
+    "local_tax_breakdown": {
+      "registration_license_tax": 7600,
+      "local_education_tax": 1520
+    },
+    "priority_examination_request_fee_per_class": 160000,
+    "renewal_registration_fee_per_class": 300000,
+    "amendment_fee_electronic": 4000,
+    "appeal_against_final_refusal_electronic": {
+      "per_class": 240000,
+      "per_designated_good_over_10": 2000,
+      "note": "The excess goods addition does not apply to appeals against a final refusal of an international trademark registration application."
+    }
+  },
+  "pct": {
+    "international_filing_fee_chf": 1330,
+    "international_search_fee": {
+      "korean": 450000,
+      "english": 1200000
+    },
+    "transmittal_fee": 45000
+  }
+}
