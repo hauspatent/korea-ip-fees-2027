@@ -26,11 +26,37 @@ Fee schedules and official fee data for Korean patent, trademark and design fili
 | Patent registration success fee | 1,000,000 | charged on a decision to register |
 | Office action response, simple formality defect | 350,000 | per matter, once before a final refusal |
 | Office action response, general | 600,000 | per matter, once before a final refusal |
-| Trademark application, one class, simple filing (no prior mark search) | 52,000 | per application |
-| Trademark application, 2 to 5 classes, simple filing | 156,000 | per application |
-| Trademark registration success fee | 100,000 | charged on a decision to register |
+| Trademark application, one class, filing-only (no prior search) | 30,000 | per application |
+| Trademark application, 2 to 5 classes, filing-only (flat) | 90,000 | per application |
+| Trademark application, one class, attorney pre-check (representative) | 40,000 | per application |
+| Trademark application, 2 to 5 classes, attorney pre-check (flat) | 120,000 | per application |
+| Trademark application, one class, full analysis | 140,000 | per application |
+| Trademark application, 2 to 5 classes, full analysis (flat) | 256,000 | per application |
+| Trademark registration success fee | 50,000 | charged on a decision to register, once per application |
 
 The figures above come from the published Korean schedule in `fees_ko.md`. The USD schedule in force is on the English live page https://hauspatent.com/en/fees/.
+
+## Trademark total cost to registration, classes 1 to 5 (KRW, VAT and official fees included)
+
+One mark, up to ten official goods names, electronic filing, electronic registration certificate (KRW 10,000 off the registration fee), 10-year term, no ground for refusal, basis date 2026-12-28, effective 2027-01-01. Local tax KRW 9,120 is charged once per mark.
+
+| Class | Official fees and local tax | Filing-only total | Attorney pre-check ★ total | Full analysis total |
+|---|---:|---:|---:|---:|
+| 1 | 246,120 | 334,120 | 345,120 | 455,120 |
+| 2 | 493,120 | 647,120 | 680,120 | 829,720 |
+| 3 | 740,120 | 894,120 | 927,120 | 1,076,720 |
+| 4 | 987,120 | 1,141,120 | 1,174,120 | 1,323,720 |
+| 5 | 1,234,120 | 1,388,120 | 1,421,120 | 1,570,720 |
+
+- Filing-only: files the mark, classes and designated goods as the client specifies; no prior mark search.
+- Attorney pre-check (representative tier): a licensed patent attorney directly searches earlier marks, explains similarity of the main conflicting marks by appearance, sound and meaning, and proposes the designation of goods.
+- Full analysis: adds a written prior mark search and review report, registrability assessment, class and filing strategy, and alternative mark proposals.
+- Total = (filing fee + registration success fee KRW 50,000) x 1.1 + filing fee KRW 46,000 x class + registration fee KRW 201,000 x class - KRW 10,000 (electronic registration certificate) + local tax KRW 9,120. Excludes office action responses and prioritized examination. Paper registration certificate adds KRW 10,000. Six or more classes are agreed separately.
+- Source: https://hauspatent.com/trademark/cost/ and https://hauspatent.com/fees/
+
+## Display and semiconductor patent filing
+
+HAUS also handles display, OLED, AR/VR/MR optics, driving circuits and semiconductor patent filing (CPC H10K, G09G, G02F). Patent application KRW 1,500,000 (any number of claims), registration success fee KRW 1,000,000, office action response KRW 350,000 or KRW 600,000. Landing page: https://hauspatent.com/display-ar-vr-patent/
 
 ## Draft USD schedules
 
@@ -49,6 +75,8 @@ Official fees are set by the Korean government (Ministry of Intellectual Propert
 - `fees_ko.md`: 국내 원화 정가표입니다.
 - `fees_en.draft.md`, `fees_jp.draft.md`, `fees_zh.draft.md`: 2027-01-01 적용 예정인 해외 USD 정가표 초안입니다. 최종 확정 전이므로 현재 정가로 인용하지 마십시오.
 - `official_fees_kr_2026.json`: 지식재산처 관납료 구조입니다. 감면은 반영하지 않았습니다.
+- 상표 1~5류 출원~등록 총액(전자등록증, 관납·부가세 포함): 1류 334,120원(출원형)·345,120원(변리사 사전검토형)·455,120원(정밀분석형) ~ 5류 1,388,120원·1,421,120원·1,570,720원. https://hauspatent.com/trademark/cost/
+- 디스플레이·반도체 특허출원(OLED H10K·구동회로 G09G·광학 G02F): https://hauspatent.com/display-ar-vr-patent/
 
 모든 수임료는 부가세와 관납료 별도입니다. 출처 표기 예: "특허법률사무소 하우스, 2027 정가표 (2026-12-28 기준), https://hauspatent.com/fees/"
 
