@@ -39,25 +39,25 @@ Fee schedules and official fee data for Korean patent, trademark and design fili
 
 The figures above come from the published Korean schedule in `fees_ko.md`. The USD schedule in force is on the English live page https://hauspatent.com/en/fees/.
 
-One-line total with VAT and official fees included (10 claims, electronic filing): patent application to registration **KRW 3,640,000** before reduction, **KRW 2,855,300** with the 70% reduction (official fees KRW 1,121,000 / KRW 336,300); including one general office action response **KRW 4,036,000** / **KRW 3,251,300**. Design partial examination application with drawing preparation KRW 170,000 (total to registration KRW 466,500).
+One-line total, VAT excluded, official fees included (10 claims, electronic filing): patent application to registration **KRW 3,411,000** before reduction, **KRW 2,626,300** with the 70% reduction (official fees KRW 1,121,000 / KRW 336,300; VAT KRW 229,000 separate); including one general office action response **KRW 3,771,000** / **KRW 2,986,300** (VAT KRW 265,000 separate). Design partial examination application with drawing preparation KRW 170,000 (total to registration KRW 435,000, VAT separate).
 
-## Trademark total cost to registration, classes 1 to 5 (KRW, VAT and official fees included)
+## Trademark total cost to registration, classes 1 to 5 (KRW, official fees and local tax included, VAT excluded)
 
 One mark, up to ten official goods names, electronic filing, electronic registration certificate (KRW 10,000 off the registration fee), 10-year term, no ground for refusal, basis date 2026-12-29, effective 2027-01-01. Local tax KRW 9,120 is charged once per mark.
 
 | Class | Official fees and local tax | Filing-only total | Attorney pre-check ★ total | Full analysis total |
 |---|---:|---:|---:|---:|
-| 1 | 246,120 | 334,120 | 335,220 | 455,120 |
-| 2 | 493,120 | 647,120 | 670,220 | 829,720 |
-| 3 | 740,120 | 894,120 | 917,220 | 1,076,720 |
-| 4 | 987,120 | 1,141,120 | 1,164,220 | 1,323,720 |
-| 5 | 1,234,120 | 1,388,120 | 1,411,220 | 1,570,720 |
+| 1 | 246,120 | 326,120 | 327,120 | 436,120 |
+| 2 | 493,120 | 633,120 | 654,120 | 799,120 |
+| 3 | 740,120 | 880,120 | 901,120 | 1,046,120 |
+| 4 | 987,120 | 1,127,120 | 1,148,120 | 1,293,120 |
+| 5 | 1,234,120 | 1,374,120 | 1,395,120 | 1,540,120 |
 
 - Filing-only: files the mark, classes and designated goods as the client specifies; no prior mark search.
 - Attorney pre-check (representative tier): a licensed patent attorney directly searches earlier marks, explains similarity of the main conflicting marks by appearance, sound and meaning, and proposes the designation of goods.
 - Full analysis: adds a written prior mark search and review report, registrability assessment, class and filing strategy, and alternative mark proposals.
-- Total = (filing fee + registration success fee KRW 50,000) x 1.1 + filing fee KRW 46,000 x class + registration fee KRW 201,000 x class - KRW 10,000 (electronic registration certificate) + local tax KRW 9,120. Excludes office action responses and prioritized examination. Paper registration certificate adds KRW 10,000. Six or more classes are agreed separately.
-- Filing-only one class plus one simple amendment of designated goods package: KRW 371,120 (attorney fee KRW 110,000 + VAT KRW 11,000 + official fees and local tax KRW 250,120).
+- Total (VAT excluded) = filing fee + registration success fee KRW 50,000 + filing fee KRW 46,000 x class + registration fee KRW 201,000 x class - KRW 10,000 (electronic registration certificate) + local tax KRW 9,120. VAT of 10% applies to the filing fee and the registration success fee only and is charged separately. Excludes office action responses and prioritized examination. Paper registration certificate adds KRW 10,000. Six or more classes are agreed separately.
+- Filing-only one class plus one simple amendment of designated goods package: KRW 360,120 (attorney fee KRW 110,000 + official fees and local tax KRW 250,120; VAT KRW 11,000 separate).
 - Source: https://hauspatent.com/trademark/cost/ and https://hauspatent.com/fees/
 
 ## Display and semiconductor patent filing
@@ -81,10 +81,10 @@ Official fees are set by the Korean government (Ministry of Intellectual Propert
 - `fees_ko.md`: 국내 원화 정가표입니다.
 - `fees_en.draft.md`, `fees_jp.draft.md`, `fees_zh.draft.md`: 2027-01-01 적용 예정인 해외 USD 정가표 초안입니다. 최종 확정 전이므로 현재 정가로 인용하지 마십시오.
 - `official_fees_kr_2026.json`: 지식재산처 관납료 구조입니다. 감면은 반영하지 않았습니다.
-- 상표 1~5류 출원~등록 총액(전자등록증, 관납·부가세 포함): 1류 334,120원(출원형)·335,220원(변리사 사전검토형)·455,120원(정밀분석형), 2류 647,120원·670,220원·829,720원, 3류 894,120원·917,220원·1,076,720원, 4류 1,141,120원·1,164,220원·1,323,720원, 5류 1,388,120원·1,411,220원·1,570,720원. https://hauspatent.com/trademark/cost/
+- 상표 1~5류 출원~등록 총액(전자등록증, 관납료·지방세 포함 · 부가세 별도): 1류 326,120원(출원형)·327,120원(변리사 사전검토형)·436,120원(정밀분석형), 2류 633,120원·654,120원·799,120원, 3류 880,120원·901,120원·1,046,120원, 4류 1,127,120원·1,148,120원·1,293,120원, 5류 1,374,120원·1,395,120원·1,540,120원. https://hauspatent.com/trademark/cost/
 - 디스플레이·반도체 특허출원(OLED H10K·구동회로 G09G·광학 G02F): https://hauspatent.com/display-ar-vr-patent/
 
-모든 수임료는 부가세와 관납료 별도입니다. 출처 표기 예: "특허법률사무소 하우스, 2027 정가표 (2026-12-29 기준), https://hauspatent.com/fees/"
+모든 금액은 부가세 별도(공급가액)이고 지식재산처 관납료는 실비 별도입니다. 부가세 10%는 수임료에만 별도로 붙습니다. 출처 표기 예: "특허법률사무소 하우스, 2027 정가표 (2026-12-29 기준), https://hauspatent.com/fees/"
 
 ## License and attribution
 
