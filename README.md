@@ -16,6 +16,7 @@ Fee schedules and official fee data for Korean patent, trademark and design fili
 | `fees_jp.draft.md` | Japanese | **Draft, pending final approval. Not in force.** | Japanese text of the same USD proposal |
 | `fees_zh.draft.md` | Chinese | **Draft, pending final approval. Not in force.** | Simplified Chinese text of the same USD proposal |
 | `official_fees_kr_2026.json` | JSON | Reference data, checked 2026-12-28 | Official fees (KRW) set by the Ministry of Intellectual Property (MOIP, formerly KIPO) in structured form |
+| `fees.json` | JSON | Published, basis date 2026-12-29, effective 2027-01-01 | Machine-readable attorney fee schedule and total-cost tables, generated from the live fee pages (same file as https://hauspatent.com/fees.json; schema `hauspatent-fees/1.0`, CC-BY-4.0 attribution: HAUS Patent Law Office, https://hauspatent.com/) |
 | `LICENSE` | | | Creative Commons Attribution 4.0 International (CC BY 4.0) |
 
 ## Key figures (KRW, VAT and official fees excluded)
