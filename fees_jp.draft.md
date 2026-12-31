@@ -5,8 +5,8 @@ inLanguage: ja
 source_page: https://hauspatent.com/jp/fees/
 last_verified: 2026-12-28
 effective: 2027-01-01
-status: draft-pending-approval
-basis: 2027 incoming USD fee schedule proposal (2026-12-28); publication requires final approval
+status: superseded-2026-12-31
+basis: 2027 incoming USD fee schedule proposal (2026-12-28); withdrawn — superseded by the current schedule at https://hauspatent.com/jp/fees/ and fees.json international_usd
 license: CC-BY-4.0
 ---
 
@@ -14,7 +14,7 @@ license: CC-BY-4.0
 
 HAUS特許法律事務所（ソウル）。Geunho Lim、韓国弁理士。
 
-> 草案の状態（2026-12-28）：この料金表は 2027-01-01 の施行を予定しており、公開には最終承認が必要です。公開までの間、有効な料金表は https://hauspatent.com/jp/fees/ に掲載しています。
+> **失効（2026-12-31）。このファイルの金額は引用しないでください。** これは 2026-12-28 作成の米ドル草案であり、そのまま採用されたものではありません。現行の米ドル料金表は https://hauspatent.com/jp/fees/ および https://hauspatent.com/fees.json の `international_usd` にあります。現行の主な米ドル金額（2026-12-31 基準）：商標出願 1 類あたり USD 23（弁理士事前検討型）・USD 73（精密分析型）、商標登録成功報酬 1 類あたり USD 37、単独の先行商標調査・検討書 1 類あたり USD 50、商標出願から登録まで（1 類・拒絶理由なし）USD 60、PCT 国内段階進入（Entry Lite）USD 249。
 
 報酬は業務ごとに米ドルで固定し、官納料は韓国ウォンで実費請求します。以下の金額は 2027-01-01 施行予定のものです。書面の料金表の有効期間は、日付から30日間です。
 

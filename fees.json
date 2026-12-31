@@ -1,8 +1,8 @@
 {
   "schema": "hauspatent-fees/1.0",
   "title": "특허법률사무소 하우스 수수료 정가표 (기계 가독 JSON, 부가세 별도)",
-  "as_of": "2026-12-29",
-  "effective_from": "2027-01-01",
+  "as_of": "2026-12-31",
+  "effective_from": "2026-12-31",
   "currency": "KRW",
   "vat_included": false,
   "vat_rate_percent": 10,
@@ -23,7 +23,7 @@
     "included_tax_basis": "총액은 수임료(공급가액) + 관납료 + 상표 지방세를 더한 금액이며 부가세 별도입니다. 특허·디자인 총액은 '관납료 포함 · 부가세 별도'(지방세 없음), 상표 총액은 '관납료·지방세 포함 · 부가세 별도'(등록면허세·지방교육세 9,120원 포함)로 적습니다. 부가세는 수임료의 10%로 별도이며, 항목의 vat_krw와 총액의 total_vat_included_krw는 참고용 필드입니다.",
     "official_fees": "지식재산처 관납료(출원료·심사청구료·등록료·우선심사 신청료 등)는 수임료와 별도이며 실비로 청구합니다.",
     "oa_once": "거절이유 대응 수임료는 같은 사건에서 거절결정 전까지 최초 1회만 청구합니다(후속 통지 포함). 거절결정 이후 재심사청구(600,000원)·심판은 별도입니다.",
-    "as_of": "기준일 2026-12-29 · 적용 2027-01-01. 모든 금액은 국내 정가표(원화) 기준이며 해외 사무 정가는 USD(영문 정가표) 기준입니다.",
+    "as_of": "기준일 2026-12-31 · 현재 적용 정가. 모든 금액은 국내 정가표(원화) 기준이며 해외 사무 정가는 USD(영문 정가표) 기준입니다.",
     "consult": "상담 신청: https://hauspatent.com/consult"
   },
   "sources": {
@@ -173,7 +173,7 @@
       "vat_krw": 15000,
       "vat_included": false,
       "official_fees_included": false,
-      "condition": "일반: 요건 확인·신청서·소명자료 기본 / 복합·초고속: 심사관 면담·보정안 검토·복합 소명자료 포함. 지식재산처 우선심사 신청료 200,000원 별도",
+      "condition": "일반: 요건 확인·신청서·소명자료 기본 / 복합·초고속: 심사관 면담·보정안 검토·복합 소명자료 포함. 지식재산처 우선심사 신청료 200,000원 별도(관납 포함 합계 일반 350,000원 · 복합·초고속 491,000원)",
       "deliverable": "우선심사 신청서",
       "source_url": "https://hauspatent.com/quote"
     },
@@ -187,23 +187,31 @@
       "vat_krw": 29100,
       "vat_included": false,
       "official_fees_included": false,
-      "condition": "일반: 요건 확인·신청서·소명자료 기본 / 복합·초고속: 심사관 면담·보정안 검토·복합 소명자료 포함. 지식재산처 우선심사 신청료 200,000원 별도",
+      "condition": "일반: 요건 확인·신청서·소명자료 기본 / 복합·초고속: 심사관 면담·보정안 검토·복합 소명자료 포함. 지식재산처 우선심사 신청료 200,000원 별도(관납 포함 합계 일반 350,000원 · 복합·초고속 491,000원)",
       "deliverable": "우선심사 신청서",
       "source_url": "https://hauspatent.com/quote"
     },
     {
       "id": "patent-prior-art-search-standalone",
       "category": "patent",
-      "service": "선행기술 조사 (검색·요약)",
+      "service": "선행기술조사 및 검토서",
       "fee_krw": 300000,
-      "fee_text": "300,000원",
+      "fee_text": "300,000원/건",
       "currency": "KRW",
       "vat_krw": 30000,
+      "unit": "1건",
       "vat_included": false,
       "official_fees_included": false,
-      "condition": "특허출원 정가에 기본 조사가 포함됩니다. 단독 의뢰 시 키워드 3개 기준으로 문헌을 찾아 요약하고, 정식 서면 보고서로 제공합니다",
-      "deliverable": "조사 요약 보고서",
-      "source_url": "https://hauspatent.com/quote"
+      "condition": "단독 의뢰 기준. 선행기술 검색, 주요 문헌 분석, 발명과의 차이점 검토, 특허등록 가능성 검토 의견을 서면 보고서로 제공합니다. 명세서 작성·무효조사·침해분석은 제외합니다. 특허출원 정가에는 기본 선행기술조사가 포함됩니다. 같은 대상을 정규출원(1,300,000원)으로 전환하면 300,000원을 전액 차감합니다(추가 1,000,000원, 누적 1,300,000원)",
+      "deliverable": "선행기술조사 및 검토서(서면)",
+      "source_url": "https://hauspatent.com/quote",
+      "conversion_credit": {
+        "to": "patent-filing",
+        "credit_krw": 300000,
+        "additional_krw": 1000000,
+        "cumulative_krw": 1300000,
+        "note": "동일 대상을 정규출원(1,300,000원)으로 전환하면 300,000원을 전액 차감합니다(추가 1,000,000원, 누적 1,300,000원)."
+      }
     },
     {
       "id": "patent-reconsideration",
@@ -389,114 +397,49 @@
       "source_url": "https://hauspatent.com/quote"
     },
     {
-      "id": "trademark-filing-filing-only-1class",
+      "id": "trademark-filing-precheck-per-class",
       "category": "trademark",
-      "service": "상표출원 · 1류 · 출원형(비분석)",
-      "fee_krw": 30000,
-      "fee_text": "30,000원",
-      "currency": "KRW",
-      "vat_krw": 3000,
-      "unit": "1상표·1류·고시명칭 10개 이내",
-      "vat_included": false,
-      "official_fees_included": false,
-      "condition": "고객이 정한 표장·상품류·지정상품 그대로 전자출원. 사전 검토 없음",
-      "source_url": "https://hauspatent.com/fees/"
-    },
-    {
-      "id": "trademark-filing-filing-only-2to5classes",
-      "category": "trademark",
-      "service": "상표출원 · 2~5류 정액 · 출원형(비분석)",
-      "fee_krw": 90000,
-      "fee_text": "90,000원",
-      "currency": "KRW",
-      "vat_krw": 9000,
-      "unit": "1상표·2~5류·고시명칭 10개 이내",
-      "vat_included": false,
-      "official_fees_included": false,
-      "condition": "고객이 정한 표장·상품류·지정상품 그대로 전자출원. 사전 검토 없음",
-      "source_url": "https://hauspatent.com/fees/"
-    },
-    {
-      "id": "trademark-filing-precheck-1class",
-      "category": "trademark",
-      "service": "상표출원 · 1류 · 변리사 사전검토형(간단 분석)",
+      "service": "상표출원 · 상품류 1류당 · 변리사 사전검토형 ★",
       "fee_krw": 31000,
-      "fee_text": "31,000원",
+      "fee_text": "31,000원/류",
       "currency": "KRW",
       "vat_krw": 3100,
-      "unit": "1상표·1류·고시명칭 10개 이내",
+      "unit": "1류",
       "vat_included": false,
       "official_fees_included": false,
-      "condition": "담당 변리사가 출원 전 선행상표를 직접 검색해 주요 충돌 후보의 외관·호칭·관념 유사 가능성을 검토·설명, 지정상품 구성 제안, 출원서 작성·전자출원",
-      "source_url": "https://hauspatent.com/fees/"
+      "condition": "담당 변리사가 출원 전 선행상표를 직접 검색해 주요 충돌 후보의 외관·호칭·관념 유사 가능성을 검토·설명, 지정상품 구성 제안, 출원서 작성·전자출원. 상품류 1류당 31,000원",
+      "source_url": "https://hauspatent.com/fees/",
+      "pricing_model": "per_class"
     },
     {
-      "id": "trademark-filing-precheck-2to5classes",
+      "id": "trademark-filing-full-analysis-per-class",
       "category": "trademark",
-      "service": "상표출원 · 2~5류 정액 · 변리사 사전검토형(간단 분석)",
-      "fee_krw": 111000,
-      "fee_text": "111,000원",
+      "service": "상표출원 · 상품류 1류당 · 정밀분석형",
+      "fee_krw": 98000,
+      "fee_text": "98,000원/류",
       "currency": "KRW",
-      "vat_krw": 11100,
-      "unit": "1상표·2~5류·고시명칭 10개 이내",
+      "vat_krw": 9800,
+      "unit": "1류",
       "vat_included": false,
       "official_fees_included": false,
-      "condition": "담당 변리사가 출원 전 선행상표를 직접 검색해 주요 충돌 후보의 외관·호칭·관념 유사 가능성을 검토·설명, 지정상품 구성 제안, 출원서 작성·전자출원",
-      "source_url": "https://hauspatent.com/fees/"
-    },
-    {
-      "id": "trademark-filing-full-analysis-1class",
-      "category": "trademark",
-      "service": "상표출원 · 1류 · 정밀분석형(분석)",
-      "fee_krw": 140000,
-      "fee_text": "140,000원",
-      "currency": "KRW",
-      "vat_krw": 14000,
-      "unit": "1상표·1류·고시명칭 10개 이내",
-      "vat_included": false,
-      "official_fees_included": false,
-      "condition": "선행상표 조사·검토 서면 보고서, 등록가능성 평가, 지정상품·출원전략 설계, 대체 표장 제안",
-      "source_url": "https://hauspatent.com/fees/"
-    },
-    {
-      "id": "trademark-filing-full-analysis-2to5classes",
-      "category": "trademark",
-      "service": "상표출원 · 2~5류 정액 · 정밀분석형(분석)",
-      "fee_krw": 256000,
-      "fee_text": "256,000원",
-      "currency": "KRW",
-      "vat_krw": 25600,
-      "unit": "1상표·2~5류·고시명칭 10개 이내",
-      "vat_included": false,
-      "official_fees_included": false,
-      "condition": "선행상표 조사·검토 서면 보고서, 등록가능성 평가, 지정상품·출원전략 설계, 대체 표장 제안",
-      "source_url": "https://hauspatent.com/fees/"
+      "condition": "선행상표 조사·검토 서면 보고서, 등록가능성 평가, 지정상품·출원전략 설계, 대체 표장 제안. 상품류 1류당 98,000원",
+      "source_url": "https://hauspatent.com/fees/",
+      "pricing_model": "per_class"
     },
     {
       "id": "trademark-registration-success-fee",
       "category": "trademark",
       "service": "상표 등록 성공사례금",
       "fee_krw": 50000,
-      "fee_text": "50,000원",
+      "fee_text": "50,000원/류",
       "currency": "KRW",
       "vat_krw": 5000,
-      "unit": "출원 1건당 1회",
+      "unit": "1류",
       "vat_included": false,
       "official_fees_included": false,
-      "condition": "등록결정 시 출원 1건당 1회 고정. 1개 류 이상 등록 결정 시 전액 발생(류 수·일부 류 거절 무관)",
-      "source_url": "https://hauspatent.com/fees/"
-    },
-    {
-      "id": "trademark-filing-6plus-classes",
-      "category": "trademark",
-      "service": "상표출원 · 6류 이상",
-      "fee_text": "별도 협의",
-      "currency": "KRW",
-      "negotiable": true,
-      "vat_included": false,
-      "official_fees_included": false,
-      "condition": "대상 상품과 지정상품을 확인한 뒤 견적을 정합니다",
-      "source_url": "https://hauspatent.com/fees/"
+      "condition": "등록결정 시 등록결정된 상품류 1류당 50,000원. 등록 성공사례금은 등록결정된 상품류에 대해서만 발생하며, 일부 상품류만 등록결정되는 경우에는 등록결정된 상품류를 기준으로 산정",
+      "source_url": "https://hauspatent.com/fees/",
+      "pricing_model": "per_class"
     },
     {
       "id": "trademark-oa-amendment-standalone",
@@ -515,11 +458,11 @@
       "id": "trademark-oa-general",
       "category": "trademark",
       "service": "의견제출통지서 대응 · 일반",
-      "fee_krw": 186000,
-      "fee_text": "186,000원",
+      "fee_krw": 200000,
+      "fee_text": "200,000원",
       "currency": "KRW",
       "vat_included": false,
-      "vat_krw": 18600,
+      "vat_krw": 20000,
       "official_fees_included": false,
       "condition": "식별력·유사 등. 인용상표 3건 이하이고 보정 지정상품이 류당 10개 이하인 경우의 기준입니다. 같은 사건에서 거절결정 전 후속 통지 대응을 포함해 최초 1회만 청구합니다.",
       "source_url": "https://hauspatent.com/trademark/cost/"
@@ -676,15 +619,23 @@
     {
       "id": "trademark-prior-mark-search-standalone",
       "category": "trademark",
-      "service": "선행상표 조사·검토서 (단독)",
-      "fee_krw": 100000,
-      "fee_text": "100,000원",
+      "service": "선행상표 조사 및 검토서 (단독)",
+      "fee_krw": 67000,
+      "fee_text": "67,000원/류",
       "currency": "KRW",
       "vat_included": false,
-      "vat_krw": 10000,
+      "vat_krw": 6700,
       "official_fees_included": false,
-      "condition": "1상표 1류, 정식 서면 검토 보고서. 변리사 사전검토형은 주요 충돌 후보를 직접 확인해 설명하고, 정밀분석형은 선행상표 조사·검토 서면 보고서를 포함합니다.",
-      "source_url": "https://hauspatent.com/trademark/cost/"
+      "condition": "선행상표 검색, 유사성·등록가능성·지정상품 검토, 서면 보고서. 1상표 1류당 67,000원이며 상품류 수만큼 더합니다. 같은 대상을 정밀분석형(98,000원/류)으로 전환하면 67,000원/류를 전액 차감합니다(잔액 31,000원/류).",
+      "source_url": "https://hauspatent.com/trademark/cost/",
+      "unit": "1류",
+      "conversion_credit": {
+        "to": "trademark-filing-full-analysis-per-class",
+        "credit_krw": 67000,
+        "unit": "1류",
+        "remaining_krw": 31000,
+        "note": "동일 대상을 정밀분석형(98,000원/류)으로 전환하면 67,000원/류를 전액 차감합니다(잔액 31,000원/류)."
+      }
     },
     {
       "id": "trademark-renewal-division",
@@ -703,7 +654,7 @@
     {
       "id": "design-filing-partial-exam",
       "category": "design",
-      "service": "디자인출원 · 일부심사",
+      "service": "디자인출원 · 사전검토형 · 일부심사",
       "fee_krw": 145000,
       "fee_text": "145,000원",
       "currency": "KRW",
@@ -711,13 +662,13 @@
       "unit": "1디자인·도면 고객 제공",
       "vat_included": false,
       "official_fees_included": false,
-      "condition": "1디자인 기준, 도면 고객 제공",
+      "condition": "1디자인 기준, 도면 고객 제공. 도면 형식·일관성 검토, 디자인 출원요건 검토, 적합한 출원 형태 검토, 보완사항 안내, 출원서 작성·전자출원 포함",
       "source_url": "https://hauspatent.com/fees/"
     },
     {
       "id": "design-filing-full-exam",
       "category": "design",
-      "service": "디자인출원 · 심사",
+      "service": "디자인출원 · 사전검토형 · 심사",
       "fee_krw": 194000,
       "fee_text": "194,000원",
       "currency": "KRW",
@@ -725,36 +676,84 @@
       "unit": "1디자인·도면 고객 제공",
       "vat_included": false,
       "official_fees_included": false,
-      "condition": "1디자인 기준, 도면 고객 제공",
+      "condition": "1디자인 기준, 도면 고객 제공. 도면 형식·일관성 검토, 디자인 출원요건 검토, 적합한 출원 형태 검토, 보완사항 안내, 출원서 작성·전자출원 포함",
+      "source_url": "https://hauspatent.com/fees/"
+    },
+    {
+      "id": "design-filing-partial-exam-full-analysis",
+      "category": "design",
+      "service": "디자인출원 · 정밀분석형 · 일부심사",
+      "fee_krw": 245000,
+      "fee_text": "245,000원",
+      "currency": "KRW",
+      "vat_krw": 24500,
+      "unit": "1디자인·도면 고객 제공",
+      "vat_included": false,
+      "official_fees_included": false,
+      "condition": "사전검토형 전체 포함. 선행디자인 조사, 유사성·등록가능성 분석, 권리범위 및 출원전략 설계, 정식 서면 분석 보고서. 1디자인 기준, 도면 고객 제공",
+      "source_url": "https://hauspatent.com/fees/"
+    },
+    {
+      "id": "design-filing-full-exam-full-analysis",
+      "category": "design",
+      "service": "디자인출원 · 정밀분석형 · 심사",
+      "fee_krw": 294000,
+      "fee_text": "294,000원",
+      "currency": "KRW",
+      "vat_krw": 29400,
+      "unit": "1디자인·도면 고객 제공",
+      "vat_included": false,
+      "official_fees_included": false,
+      "condition": "사전검토형 전체 포함. 선행디자인 조사, 유사성·등록가능성 분석, 권리범위 및 출원전략 설계, 정식 서면 분석 보고서. 1디자인 기준, 도면 고객 제공",
       "source_url": "https://hauspatent.com/fees/"
     },
     {
       "id": "design-drawings-partial-exam",
       "category": "design",
-      "service": "도면 작성 대행 · 일부심사 출원 동반",
+      "service": "도면 제작 (별도 선택) · 일부심사 출원 동반",
       "fee_krw": 25000,
-      "fee_text": "25,000원 / 53,000원",
+      "fee_text": "25,000원",
       "currency": "KRW",
       "vat_krw": 2500,
       "unit": "기본 7면도",
       "vat_included": false,
       "official_fees_included": false,
-      "condition": "기본 7면도. 일부심사 출원과 함께 하면 25,000원(출원+도면 170,000원), 심사 디자인과 함께 하면 53,000원(출원+도면 247,000원)",
+      "condition": "기본 7면도. 일부심사 출원과 함께 선택하면 25,000원(사전검토형 출원+도면 170,000원 · 정밀분석형 270,000원)",
       "source_url": "https://hauspatent.com/fees/"
     },
     {
       "id": "design-drawings-full-exam",
       "category": "design",
-      "service": "도면 작성 대행 · 심사 디자인 동반",
+      "service": "도면 제작 (별도 선택) · 심사 디자인 동반",
       "fee_krw": 53000,
-      "fee_text": "25,000원 / 53,000원",
+      "fee_text": "53,000원",
       "currency": "KRW",
       "vat_krw": 5300,
       "unit": "기본 7면도",
       "vat_included": false,
       "official_fees_included": false,
-      "condition": "기본 7면도. 일부심사 출원과 함께 하면 25,000원(출원+도면 170,000원), 심사 디자인과 함께 하면 53,000원(출원+도면 247,000원)",
+      "condition": "기본 7면도. 심사 디자인과 함께 선택하면 53,000원(사전검토형 출원+도면 247,000원 · 정밀분석형 347,000원). 사진·3D 기반 67,000원, 복잡한 신규 제작 194,000원",
       "source_url": "https://hauspatent.com/fees/"
+    },
+    {
+      "id": "design-prior-design-search-standalone",
+      "category": "design",
+      "service": "선행디자인 조사 및 검토서 (단독)",
+      "fee_krw": 100000,
+      "fee_text": "100,000원/디자인",
+      "currency": "KRW",
+      "vat_krw": 10000,
+      "unit": "1디자인",
+      "vat_included": false,
+      "official_fees_included": false,
+      "condition": "1디자인 기준. 선행디자인 조사, 유사성·등록가능성 분석, 서면 검토 보고서. 정밀분석형 디자인출원으로 전환하면 100,000원 전액 차감",
+      "source_url": "https://hauspatent.com/fees/",
+      "conversion_credit": {
+        "to": "design-filing-full-analysis",
+        "credit_krw": 100000,
+        "unit": "1디자인",
+        "note": "정밀분석형 디자인출원(일부심사 245,000원·심사 294,000원)으로 전환하면 100,000원을 전액 차감합니다."
+      }
     },
     {
       "id": "design-registration-success-fee-partial",
@@ -835,6 +834,26 @@
       "source_url": "https://hauspatent.com/fees/"
     },
     {
+      "id": "design-precheck-standalone",
+      "category": "design",
+      "service": "디자인 사전검토 (단독)",
+      "fee_krw": 53000,
+      "fee_text": "53,000원/디자인",
+      "currency": "KRW",
+      "vat_krw": 5300,
+      "unit": "1디자인",
+      "vat_included": false,
+      "official_fees_included": false,
+      "condition": "1디자인. 도면 형식·일관성, 디자인 출원요건 사전검토. 단독 의뢰 시에만 적용하며 디자인출원 전환 시 전액 차감",
+      "source_url": "https://hauspatent.com/quote",
+      "conversion_credit": {
+        "to": "design-filing",
+        "credit_krw": 53000,
+        "unit": "1디자인",
+        "note": "디자인출원으로 전환하면 53,000원을 전액 차감합니다."
+      }
+    },
+    {
       "id": "hourly-rate",
       "category": "other",
       "service": "시간당 보수",
@@ -845,7 +864,7 @@
       "unit": "1시간",
       "vat_included": false,
       "official_fees_included": false,
-      "condition": "정액 항목에 없는 업무의 견적 기준",
+      "condition": "심판·소송·이의신청 등 분쟁성 절차 전용. 출원·조사·검토 항목에는 적용하지 않습니다",
       "source_url": "https://hauspatent.com/fees/"
     },
     {
@@ -1248,35 +1267,36 @@
     }
   ],
   "trademark_total_to_registration": {
-    "title": "상표 1~5류 출원~등록 총액 (관납료·지방세 포함 · 부가세 별도)",
+    "title": "상표 출원~등록 총액 (관납료·지방세 포함 · 부가세 별도)",
     "condition": "1상표 · 고시명칭 10개 이내 · 전자출원 · 전자등록증 · 거절이유 없음 · 10년 등록",
-    "as_of": "2026-12-29",
-    "effective_from": "2027-01-01",
+    "as_of": "2026-12-31",
+    "effective_from": "2026-12-31",
     "paper_registration_certificate_add_krw": 10000,
     "vat_included": false,
     "vat_rate_percent": 10,
     "official_fees_included": true,
     "local_tax_included": true,
-    "formula": "총액(부가세 별도) = 출원 수임료 + 등록 성공사례금 50,000원 + 출원료 46,000원×류 + 설정등록료 201,000원×류 − 전자등록증 10,000원 + 지방세 9,120원(상표 1건당 1회, 류 무관). 부가세 10%는 출원 수임료 + 성공사례금에만 별도로 붙는다(vat_krw).",
+    "attorney_fee_per_class_krw": {
+      "attorney_precheck": 31000,
+      "full_analysis": 98000
+    },
+    "formula": "총액(부가세 별도) = 출원 수임료(사전검토형 31,000원×류 · 정밀분석형 98,000원×류) + 등록 성공사례금 50,000원×류 + 출원료 46,000원×류 + 설정등록료 201,000원×류 − 전자등록증 10,000원 + 지방세 9,120원(상표 1건당 1회). 등록 성공사례금은 등록결정된 상품류에 대해서만 발생하며, 일부 상품류만 등록결정되는 경우에는 등록결정된 상품류를 기준으로 성공사례금을 산정한다. 부가세 10%는 출원 수임료 + 성공사례금에만 별도로 붙는다(vat_krw).",
     "rows": [
       {
         "classes": 1,
         "label": "1류",
         "official_fees_and_local_tax_krw": 246120,
         "totals_krw": {
-          "filing_only": 326120,
           "attorney_precheck": 327120,
-          "full_analysis": 436120
+          "full_analysis": 394120
         },
         "vat_krw": {
-          "filing_only": 8000,
           "attorney_precheck": 8100,
-          "full_analysis": 19000
+          "full_analysis": 14800
         },
         "total_vat_included_krw": {
-          "filing_only": 334120,
           "attorney_precheck": 335220,
-          "full_analysis": 455120
+          "full_analysis": 408920
         }
       },
       {
@@ -1284,19 +1304,16 @@
         "label": "2류",
         "official_fees_and_local_tax_krw": 493120,
         "totals_krw": {
-          "filing_only": 633120,
-          "attorney_precheck": 654120,
-          "full_analysis": 799120
+          "attorney_precheck": 655120,
+          "full_analysis": 789120
         },
         "vat_krw": {
-          "filing_only": 14000,
-          "attorney_precheck": 16100,
-          "full_analysis": 30600
+          "attorney_precheck": 16200,
+          "full_analysis": 29600
         },
         "total_vat_included_krw": {
-          "filing_only": 647120,
-          "attorney_precheck": 670220,
-          "full_analysis": 829720
+          "attorney_precheck": 671320,
+          "full_analysis": 818720
         }
       },
       {
@@ -1304,19 +1321,16 @@
         "label": "3류",
         "official_fees_and_local_tax_krw": 740120,
         "totals_krw": {
-          "filing_only": 880120,
-          "attorney_precheck": 901120,
-          "full_analysis": 1046120
+          "attorney_precheck": 983120,
+          "full_analysis": 1184120
         },
         "vat_krw": {
-          "filing_only": 14000,
-          "attorney_precheck": 16100,
-          "full_analysis": 30600
+          "attorney_precheck": 24300,
+          "full_analysis": 44400
         },
         "total_vat_included_krw": {
-          "filing_only": 894120,
-          "attorney_precheck": 917220,
-          "full_analysis": 1076720
+          "attorney_precheck": 1007420,
+          "full_analysis": 1228520
         }
       },
       {
@@ -1324,19 +1338,16 @@
         "label": "4류",
         "official_fees_and_local_tax_krw": 987120,
         "totals_krw": {
-          "filing_only": 1127120,
-          "attorney_precheck": 1148120,
-          "full_analysis": 1293120
+          "attorney_precheck": 1311120,
+          "full_analysis": 1579120
         },
         "vat_krw": {
-          "filing_only": 14000,
-          "attorney_precheck": 16100,
-          "full_analysis": 30600
+          "attorney_precheck": 32400,
+          "full_analysis": 59200
         },
         "total_vat_included_krw": {
-          "filing_only": 1141120,
-          "attorney_precheck": 1164220,
-          "full_analysis": 1323720
+          "attorney_precheck": 1343520,
+          "full_analysis": 1638320
         }
       },
       {
@@ -1344,19 +1355,16 @@
         "label": "5류",
         "official_fees_and_local_tax_krw": 1234120,
         "totals_krw": {
-          "filing_only": 1374120,
-          "attorney_precheck": 1395120,
-          "full_analysis": 1540120
+          "attorney_precheck": 1639120,
+          "full_analysis": 1974120
         },
         "vat_krw": {
-          "filing_only": 14000,
-          "attorney_precheck": 16100,
-          "full_analysis": 30600
+          "attorney_precheck": 40500,
+          "full_analysis": 74000
         },
         "total_vat_included_krw": {
-          "filing_only": 1388120,
-          "attorney_precheck": 1411220,
-          "full_analysis": 1570720
+          "attorney_precheck": 1679620,
+          "full_analysis": 2048120
         }
       }
     ],
@@ -1366,72 +1374,121 @@
     ]
   },
   "trademark_stage_totals": {
-    "title": "상표 출원~등록 3단계 총 예상 비용 (변리사 사전검토형 · 1상표·1류·고시명칭 10개 이내 · 전자등록증 기준 · 부가세 별도)",
-    "condition": "①출원 단독 ②출원~등록(거절이유 없음) ③출원~거절이유 대응 1회(일반 200,000원)~등록. 관납료·지방세 포함 · 부가세 별도 총액은 1류 기준(부가세는 별도)",
+    "title": "상표 출원~등록 3단계 총 예상 비용 (변리사 사전검토형 · 1상표·고시명칭 10개 이내 · 전자등록증 기준 · 관납료·지방세 포함 · 부가세 별도)",
+    "condition": "①출원 단독 ②출원~등록(거절이유 없음) ③출원~거절이유 대응 1회(일반 200,000원)~등록. 1상표·고시명칭 10개 이내·전자등록증·거절이유 없음 기준. 부가세는 별도(vat_krw·total_vat_included_krw 참고 필드)",
     "vat_included": false,
+    "attorney_fee_per_class_krw": {
+      "attorney_precheck": 31000,
+      "full_analysis": 98000
+    },
+    "note": "표는 변리사 사전검토형(31,000원/류) 기준입니다. 정밀분석형(98,000원/류)은 류당 수임료가 67,000원 더합니다.",
     "rows": [
       {
         "stage": "① 출원 단독",
-        "attorney_fee_1class_krw": 31000,
-        "attorney_fee_2to5classes_krw": 111000,
-        "vat_1class_krw": 3100,
-        "vat_2to5classes_krw": 11100,
-        "total_with_official_fees_1class_krw": 77000,
-        "total_vat_included_1class_krw": 80100
+        "per_class": [
+          {
+            "classes": 1,
+            "total_with_official_fees_krw": 77000,
+            "vat_krw": 3100,
+            "total_vat_included_krw": 80100
+          },
+          {
+            "classes": 2,
+            "total_with_official_fees_krw": 154000,
+            "vat_krw": 6200,
+            "total_vat_included_krw": 160200
+          },
+          {
+            "classes": 3,
+            "total_with_official_fees_krw": 231000,
+            "vat_krw": 9300,
+            "total_vat_included_krw": 240300
+          },
+          {
+            "classes": 4,
+            "total_with_official_fees_krw": 308000,
+            "vat_krw": 12400,
+            "total_vat_included_krw": 320400
+          },
+          {
+            "classes": 5,
+            "total_with_official_fees_krw": 385000,
+            "vat_krw": 15500,
+            "total_vat_included_krw": 400500
+          }
+        ]
       },
       {
         "stage": "② 출원~등록 (거절이유 없음)",
-        "attorney_fee_1class_krw": 81000,
-        "attorney_fee_2to5classes_krw": 161000,
-        "vat_1class_krw": 8100,
-        "vat_2to5classes_krw": 16100,
-        "total_with_official_fees_1class_krw": 327120,
-        "total_vat_included_1class_krw": 335220
+        "per_class": [
+          {
+            "classes": 1,
+            "total_with_official_fees_krw": 327120,
+            "vat_krw": 8100,
+            "total_vat_included_krw": 335220
+          },
+          {
+            "classes": 2,
+            "total_with_official_fees_krw": 655120,
+            "vat_krw": 16200,
+            "total_vat_included_krw": 671320
+          },
+          {
+            "classes": 3,
+            "total_with_official_fees_krw": 983120,
+            "vat_krw": 24300,
+            "total_vat_included_krw": 1007420
+          },
+          {
+            "classes": 4,
+            "total_with_official_fees_krw": 1311120,
+            "vat_krw": 32400,
+            "total_vat_included_krw": 1343520
+          },
+          {
+            "classes": 5,
+            "total_with_official_fees_krw": 1639120,
+            "vat_krw": 40500,
+            "total_vat_included_krw": 1679620
+          }
+        ]
       },
       {
         "stage": "③ 출원~거절이유 대응 1회~등록",
-        "attorney_fee_1class_krw": 281000,
-        "attorney_fee_2to5classes_krw": 361000,
-        "vat_1class_krw": 28100,
-        "vat_2to5classes_krw": 36100,
-        "total_with_official_fees_1class_krw": 527120,
-        "total_vat_included_1class_krw": 555220
+        "per_class": [
+          {
+            "classes": 1,
+            "total_with_official_fees_krw": 527120,
+            "vat_krw": 28100,
+            "total_vat_included_krw": 555220
+          },
+          {
+            "classes": 2,
+            "total_with_official_fees_krw": 855120,
+            "vat_krw": 36200,
+            "total_vat_included_krw": 891320
+          },
+          {
+            "classes": 3,
+            "total_with_official_fees_krw": 1183120,
+            "vat_krw": 44300,
+            "total_vat_included_krw": 1227420
+          },
+          {
+            "classes": 4,
+            "total_with_official_fees_krw": 1511120,
+            "vat_krw": 52400,
+            "total_vat_included_krw": 1563520
+          },
+          {
+            "classes": 5,
+            "total_with_official_fees_krw": 1839120,
+            "vat_krw": 60500,
+            "total_vat_included_krw": 1899620
+          }
+        ]
       }
     ],
-    "source_url": "https://hauspatent.com/trademark/cost/"
-  },
-  "trademark_simple_amendment_package": {
-    "title": "상표 1류 출원~등록 + 지정상품 단순 보정 1회 포함 패키지 (출원형 1류 · 전자등록증 · 관납료·지방세 포함 · 부가세 별도)",
-    "total_krw": 360120,
-    "attorney_fee_krw": 110000,
-    "vat_krw": 11000,
-    "total_vat_included_krw": 371120,
-    "official_fees_and_local_tax_krw": 250120,
-    "components": [
-      {
-        "item": "출원형 1류 출원 수임료",
-        "fee_krw": 30000
-      },
-      {
-        "item": "지정상품 단순 보정 1회 (사전 포함)",
-        "fee_krw": 30000
-      },
-      {
-        "item": "등록 성공사례금",
-        "fee_krw": 50000
-      },
-      {
-        "item": "출원·등록 관납료 · 지방세 (1류)",
-        "fee_krw": 246120
-      },
-      {
-        "item": "보정서 제출 관납료",
-        "fee_krw": 4000
-      }
-    ],
-    "condition": "1상표·1류·고시명칭 10개 이내·전자출원·전자등록증·10년, 거절결정 없음. 단독 지정상품 단순 보정(100,000원)과 별개 상품. 부가세 별도",
-    "vat_included": false,
-    "official_fees_included": true,
     "source_url": "https://hauspatent.com/trademark/cost/"
   },
   "patent_total_to_registration_examples": {
@@ -1492,7 +1549,16 @@
       "registration_success_fee": 145000,
       "official_fees": 120000
     },
-    "condition": "1디자인 · 기본 7면도 · 전자출원 · 관납료 포함 · 부가세 별도(지방세 없음) · 감면 없음",
+    "full_analysis_total_krw": 535000,
+    "full_analysis_vat_krw": 41500,
+    "full_analysis_total_vat_included_krw": 576500,
+    "full_analysis_components_krw": {
+      "filing_partial_exam": 245000,
+      "drawings_basic_7_views": 25000,
+      "registration_success_fee": 145000,
+      "official_fees": 120000
+    },
+    "condition": "1디자인 · 기본 7면도 · 전자출원 · 관납료 포함 · 부가세 별도(지방세 없음) · 감면 없음. total_krw는 사전검토형, full_analysis_total_krw는 정밀분석형",
     "vat_included": false,
     "official_fees_included": true,
     "source_url": "https://hauspatent.com/"
@@ -1504,10 +1570,10 @@
     "source_url": "https://hauspatent.com/en/fees/",
     "pct_national_phase_entry": [
       {
-        "service": "PCT national phase entry: Entry Lite (filing and report; translation separate)",
+        "service": "PCT national phase entry: Entry Lite (first case per client; filing and report; translation separate)",
         "fee_text_usd": "$249",
         "fee_usd": 249,
-        "official_fees_krw_at_cost": "46,000 + 166,000 + 51,000 × claims (10 claims: 722,000)",
+        "official_fees_krw_at_cost": "46,000 at entry. Examination request fee when requested: 166,000 + 51,000 × claims (10 claims with filing: 722,000)",
         "included": "National phase documents and filing, power of attorney check, filing report in English, deadline docket, applicant code registration"
       },
       {
@@ -1518,7 +1584,7 @@
         "included": "Entry and report, Korean translation up to 8,000 words, examination request, one voluntary amendment (claim clean-up), deadline docket for one year"
       },
       {
-        "service": "Examination request (when not filed with entry)",
+        "service": "Examination request (when not included in the Volume Pack)",
         "fee_text_usd": "$50",
         "fee_usd": 50,
         "official_fees_krw_at_cost": "166,000 + 51,000 × number of claims (10 claims: 676,000)",
@@ -1528,15 +1594,15 @@
         "service": "Paris Convention direct filing (priority claim)",
         "fee_text_usd": "$25",
         "fee_usd": 25,
-        "official_fees_krw_at_cost": "46,000 + 18,000 (priority claim)",
-        "included": "Application documents and filing, priority claim, filing report"
+        "official_fees_krw_at_cost": "46,000 + 18,000 per priority claimed",
+        "included": "Filing of the Korean application based on the documents you provide, priority claim, filing report. Drafting and translation are separate"
       },
       {
         "service": "Extension of the Korean translation deadline by one month",
         "fee_text_usd": "$50",
         "fee_usd": 50,
         "official_fees_krw_at_cost": "20,000",
-        "included": "Written request filed between one month before the 31-month deadline and the deadline"
+        "included": "Written request filed between one month before the 31-month deadline and the deadline. The entry itself must be filed within the 31 months"
       }
     ],
     "translation": [
@@ -1544,7 +1610,7 @@
         "source_language": "English",
         "rate": "USD 0.03 per word",
         "minimum": "USD 200",
-        "notes": "Claims compared with the original; text inside drawings"
+        "notes": "Claims checked against the original; text inside drawings translated"
       },
       {
         "source_language": "Japanese",
@@ -1570,7 +1636,7 @@
         "type": "Response to a notice of presentation of opinion (written opinion and amendment)",
         "fee_text_usd": "$700-1,300",
         "scope": "Analysis of the notice and cited references, claim comparison, amendment design, written opinion and amendment, deadline management",
-        "notes": "KRW guide 930,000-1,740,000. Translation of the grounds of rejection into English, if needed, is USD 28 per 100 words for pages exceeding one"
+        "notes": "KRW guide 930,000-1,740,000. English translation of the grounds of rejection, if requested: USD 28 per 100 English words of the translation; only pages after the first are charged"
       },
       {
         "type": "Interview with an examiner",
@@ -1594,33 +1660,33 @@
         "type": "Request for a time extension",
         "fee_text_usd": "$90",
         "scope": "Request to extend the time limit set by the examiner",
-        "notes": "KRW guide 120,000. Official fee by round: 1st 20,000; 2nd 30,000; 3rd 60,000; 4th 120,000; 5th and up 240,000 KRW"
+        "notes": "KRW guide 120,000. Official fee by extension period (cumulative): KRW 20,000 for month 1, plus KRW 30,000 for month 2, plus KRW 60,000 for month 3, plus KRW 120,000 for month 4, plus KRW 240,000 for each further month"
       }
     ],
     "other_services": [
       {
-        "service": "Trademark application: 1 class",
-        "fee_text_usd": "$39",
+        "service": "Trademark application: per class (attorney pre-check)",
+        "fee_text_usd": "$23",
         "official_fees_krw_at_cost": "46,000 KRW per class",
-        "notes": "KRW 52,000 for 1 class (VAT excluded), including prior mark search and review. Filing-stage total KRW 103,200 incl. VAT and the filing fee"
+        "notes": "KRW 31,000 per class (VAT excluded), including prior mark search and review. Filing-stage total for 1 class: KRW 77,000 excluding VAT (KRW 80,100 including VAT of KRW 3,100 and the 46,000 KRW filing fee). For 2 classes: attorney fee KRW 62,000; filing-stage total KRW 154,000"
       },
       {
-        "service": "Trademark application: 2-5 classes",
-        "fee_text_usd": "$117",
+        "service": "Trademark application: per class (full analysis)",
+        "fee_text_usd": "$73",
         "official_fees_krw_at_cost": "46,000 KRW per class",
-        "notes": "KRW 156,000 in total for 2 to 5 classes (VAT excluded), including prior mark search and review. Six or more classes are agreed separately. Filing-stage total from KRW 263,600 (2 classes) incl. VAT and the filing fee"
+        "notes": "KRW 98,000 per class (VAT excluded), including a written prior mark search and review report, registrability assessment and filing strategy. Filing-stage total for 1 class: KRW 144,000 (VAT KRW 9,800); for 2 classes: attorney fee KRW 196,000, filing-stage total KRW 288,000. Classes 1 to 45 are all charged at the same per-class rate"
       },
       {
         "service": "Trademark registration success fee (on a decision to register)",
-        "fee_text_usd": "$75",
+        "fee_text_usd": "$37",
         "official_fees_krw_at_cost": "201,000 KRW per class (10 years) + 9,120 KRW local tax",
-        "notes": "KRW 100,000 per application, once regardless of the number of classes. Charged only when registration is decided. Registration fee for 10 years is separate"
+        "notes": "KRW 50,000 per class. Charged only when registration is decided; the fee applies to the classes that receive a decision to register. Registration fee for 10 years is separate"
       },
       {
         "service": "Trademark application through registration (1 class, no office action)",
-        "fee_text_usd": "$114",
+        "fee_text_usd": "$60",
         "official_fees_krw_at_cost": "46,000 + 201,000 KRW per class + 9,120 KRW local tax",
-        "notes": "KRW 152,000: filing KRW 52,000 + registration success fee KRW 100,000"
+        "notes": "KRW 81,000: filing KRW 31,000 + registration success fee KRW 50,000 (USD 23 + USD 37)"
       },
       {
         "service": "Trademark refusal review and analysis (standalone)",
@@ -1631,7 +1697,7 @@
       {
         "service": "Trademark response to a notice of presentation of opinion (written opinion and amendment)",
         "fee_text_usd": "$400",
-        "official_fees_krw_at_cost": "N/A",
+        "official_fees_krw_at_cost": "4,000 KRW if the designated goods are amended (electronic)",
         "notes": "KRW guide 530,000. Applies where the rejection is based on up to 3 cited marks and up to 10 goods to be amended per class"
       },
       {
@@ -1643,7 +1709,7 @@
       {
         "service": "Trademark Madrid provisional refusal response",
         "fee_text_usd": "$150 / $450 / $200",
-        "official_fees_krw_at_cost": "10,000 KRW for amendment of goods",
+        "official_fees_krw_at_cost": "10,000 KRW per amendment of goods (Madrid international registration)",
         "notes": "Review and analysis $150 (not charged if the response follows) / response $450 (up to 3 cited marks and 10 goods per class) / amendment of goods $200"
       },
       {
@@ -1655,13 +1721,13 @@
       {
         "service": "Trademark request for a time extension",
         "fee_text_usd": "$90",
-        "official_fees_krw_at_cost": "1st 20,000; 2nd 30,000 KRW",
+        "official_fees_krw_at_cost": "KRW 20,000 for month 1, plus 30,000 for month 2",
         "notes": "KRW guide 120,000"
       },
       {
         "service": "Design office action response (written opinion and amendment)",
         "fee_text_usd": "$400-800",
-        "official_fees_krw_at_cost": "N/A",
+        "official_fees_krw_at_cost": "4,000 KRW per design if amended (electronic)",
         "notes": "KRW guide 530,000-1,070,000"
       },
       {
@@ -1673,7 +1739,7 @@
       {
         "service": "Design request for a time extension",
         "fee_text_usd": "$90",
-        "official_fees_krw_at_cost": "1st 20,000; 2nd 30,000 KRW",
+        "official_fees_krw_at_cost": "KRW 20,000 for month 1, plus 30,000 for month 2",
         "notes": "KRW guide 120,000"
       },
       {
@@ -1684,15 +1750,15 @@
       },
       {
         "service": "Prior mark search and review (standalone)",
-        "fee_text_usd": "$39",
+        "fee_text_usd": "$50",
         "official_fees_krw_at_cost": "N/A",
-        "notes": "KRW 52,000 for 1 mark, 1 class"
+        "notes": "KRW 67,000 per class for 1 mark, 1 class; credited in full toward a full-analysis filing"
       },
       {
         "service": "Trademark renewal (10 years)",
-        "fee_text_usd": "$36",
+        "fee_text_usd": "$37",
         "official_fees_krw_at_cost": "300,000 KRW per class + 9,120 KRW local tax",
-        "notes": "KRW 48,000 per class"
+        "notes": "KRW 50,000 per class"
       },
       {
         "service": "Patent registration",
@@ -1704,7 +1770,7 @@
         "service": "Annual fee (annuity) payment",
         "fee_text_usd": "$50",
         "official_fees_krw_at_cost": "Set by the year and claim count",
-        "notes": "Each additional year $20"
+        "notes": "Each additional year in the same payment request $20"
       },
       {
         "service": "PPH request using search results",
@@ -1721,13 +1787,13 @@
       {
         "service": "Voluntary amendment (claim reduction)",
         "fee_text_usd": "$200",
-        "official_fees_krw_at_cost": "N/A",
-        "notes": "With a review proposal $450"
+        "official_fees_krw_at_cost": "4,000 KRW",
+        "notes": "Voluntary amendment after filing. With a review proposal $450"
       },
       {
         "service": "Divisional application",
         "fee_text_usd": "$350",
-        "official_fees_krw_at_cost": "Same as an application",
+        "official_fees_krw_at_cost": "1× the application fee for the 1st division, 2× for the 2nd, 3× for the 3rd, 4× for the 4th, 5× for the 5th and later",
         "notes": "Filed from a pending application"
       },
       {
@@ -1752,7 +1818,7 @@
   "official_fees_krw": {
     "title": "지식재산처 관납료 (실비)",
     "note": "관납료는 지식재산처에 내는 실비로 수임료와 별도입니다. 전자출원·감면 없음 기준이며 청구항 수·류 수에 따라 달라집니다.",
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-31",
     "source_urls": [
       "https://hauspatent.com/en/fees/",
       "https://hauspatent.com/trademark/cost/",

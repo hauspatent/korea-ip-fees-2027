@@ -5,8 +5,8 @@ inLanguage: en
 source_page: https://hauspatent.com/en/fees/
 last_verified: 2026-12-28
 effective: 2027-01-01
-status: draft-pending-approval
-basis: 2027 incoming USD fee schedule proposal (2026-12-28); publication requires final approval
+status: superseded-2026-12-31
+basis: 2027 incoming USD fee schedule proposal (2026-12-28); withdrawn — superseded by the current schedule at https://hauspatent.com/en/fees/ and fees.json international_usd
 license: CC-BY-4.0
 ---
 
@@ -14,7 +14,7 @@ license: CC-BY-4.0
 
 HAUS Patent Law Office, Seoul. Geunho Lim, Korean Patent Attorney.
 
-> Draft status (2026-12-28): this schedule is proposed to take effect on 2027-01-01 and awaits final approval before publication. Until it is published, the schedule in force is shown at https://hauspatent.com/en/fees/.
+> **Superseded (2026-12-31). Do not cite the amounts in this file.** This is the USD proposal of 2026-12-28 and was not adopted as written. The USD schedule in force is at https://hauspatent.com/en/fees/ and in the `international_usd` section of https://hauspatent.com/fees.json. Current headline USD figures (basis 2026-12-31): trademark application USD 23 per class (attorney pre-check), USD 73 per class (full analysis); trademark registration success fee USD 37 per class; prior mark search and review report (standalone) USD 50 per class; trademark application through registration, 1 class, no office action USD 60; PCT national phase entry (Entry Lite) USD 249.
 
 Professional fees are fixed in US dollars and official fees are billed at cost in Korean won. Amounts below are effective 2027-01-01; a written rate schedule is valid for 30 days.
 

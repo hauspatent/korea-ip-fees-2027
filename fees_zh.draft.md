@@ -5,8 +5,8 @@ inLanguage: zh-Hans
 source_page: https://hauspatent.com/zh/
 last_verified: 2026-12-28
 effective: 2027-01-01
-status: draft-pending-approval
-basis: 2027 incoming USD fee schedule proposal (2026-12-28); publication requires final approval
+status: superseded-2026-12-31
+basis: 2027 incoming USD fee schedule proposal (2026-12-28); withdrawn — superseded by the current schedule at https://hauspatent.com/zh/ and fees.json international_usd
 license: CC-BY-4.0
 ---
 
@@ -14,7 +14,7 @@ license: CC-BY-4.0
 
 HAUS 特许法律事务所（首尔）。Geunho Lim，韩国辩理士。
 
-> 草案状态（2026-12-28）：本收费表拟于 2027-01-01 生效，公开前需经最终确认。在公开之前，现行收费表见 https://hauspatent.com/zh/ 。
+> **已失效（2026-12-31）。请勿引用本文件中的金额。** 本文件是 2026-12-28 起草的美元收费表草案，并未按原样采用。现行美元收费表见 https://hauspatent.com/zh/ 以及 https://hauspatent.com/fees.json 的 `international_usd`。现行主要美元金额（2026-12-31 基准）：商标申请每类 USD 23（辩理士事前检索型）、每类 USD 73（精密分析型）；商标注册成功报酬每类 USD 37；单独先行商标调查及检索报告每类 USD 50；商标申请至注册（1 类、无驳回理由）USD 60；PCT 进入国家阶段（Entry Lite）USD 249。
 
 专业服务费以美元固定收取，官费按实际金额以韩元收取。以下金额拟于 2027-01-01 生效。书面收费表的有效期为自出具之日起 30 日。
 
